@@ -1,9 +1,9 @@
 # Hi, I'm Adem 👋
-<h5>💻 Software Developer specializing in Web Technologies and Object-Oriented Programming.</h5>
-## 💫 About Me:
-- 🔭 **Full Stack Web Development:** Building responsive applications with HTML, CSS, JavaScript, PHP, and SQL.
-- 🏛️ **Database Architecture:** Designing structured schemas and dynamic content connections using MariaDB.
-- 🧩 **Object-Oriented Design:** Applying strong OOP principles (Java/C++) and logical problem-solving.
+<h4>💻 Software Developer specializing in Web Technologies and Object-Oriented Programming.</h5>
+<h2>💫 About Me:</h2>
+🔭 <b>Full Stack Web Development:</b> Building responsive applications with HTML, CSS, JavaScript, PHP, and SQL.<br>
+🏛️ <b>Database Architecture:</b> Designing structured schemas and dynamic content connections using MariaDB.<br>
+🧩 <b>Object-Oriented Design:</b> Applying strong OOP principles (Java/C++) and logical problem-solving.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adem-essouei-444a36322) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adem.essouei@gmail.com)
